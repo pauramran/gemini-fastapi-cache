@@ -1,0 +1,27 @@
+[
+  {
+    "question": "¿Cuántos estados tiene México?",
+    "answer": "México tiene **31 estados**.\n\nAdemás, cuenta con la Ciudad de México, que es una entidad federativa con un estatus similar al de un estado, sumando un total de **32 entidades federativas**.",
+    "timestamp": "2025-11-13T17:02:15.704810"
+  },
+  {
+    "question": "¿Cuál es la ciudad más poblada de México?",
+    "answer": "La Ciudad de México (CDMX).",
+    "timestamp": "2025-11-13T17:03:05.960717"
+  },
+  {
+    "question": "¿Cuál es la población de México?",
+    "answer": "La población de México es aproximadamente **129 millones de personas**.\n\nEste dato es una estimación del Instituto Nacional de Estadística y Geografía (INEGI) y corresponde a las proyecciones más recientes, usualmente referidas para el año 2023 o inicios de 2024.",
+    "timestamp": "2025-11-13T17:08:45.187501"
+  },
+  {
+    "question": "¿Cuál es el estado con más múnicipios en México y cuántos tiene?",
+    "answer": "El estado con más municipios en México es **Oaxaca**, con **570** municipios.",
+    "timestamp": "2025-11-13T17:25:08.041800"
+  },
+  {
+    "question": "¿Cual es el estado menos poblado en México?",
+    "answer": "El estado menos poblado en México es **Baja California Sur**.",
+    "timestamp": "2025-11-13T17:27:50.746742"
+  }
+]
